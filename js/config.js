@@ -43,7 +43,7 @@ export const CONFIG = {
     nameTagHeight: 2.35,
   },
 
-  speed: { start: 12, max: 24, accel: 0.17 },   // units/s, units/s^2
+  speed: { start: 10, max: 24, accel: 0.17 },   // units/s, units/s^2
   difficulty: { rampSeconds: 120 },              // 0..1 over this many seconds
 
   roofs: {
